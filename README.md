@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there, welcome to my repository! 👋
+
+[![Leetcode Stats](https://leetcard.Jacoblin.cool/davenatsirt)](https://leetcode.com/davenatsirt)
 
 <!--
 **davenatsirt/davenatsirt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
